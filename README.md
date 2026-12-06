@@ -3,3 +3,4 @@ L'ensemble des fichiers que l'on peut retrouver dans ce repository sont les TP d
 Les fichiers sont numérotés de 1 à 10 et sont au format .alg
 Dans le fichier TP 1 Exercice 1.alg j'ai modifier fin du programme par fin du jeu
 Ajout des fichiers correspondants au TP 6 de numériques. Les fichiers sont eux aussi numérotés. 
+Pour simplifier, j'ai séparé le TP1 et le TP6 dans deux dossiers. 
